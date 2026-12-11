@@ -1078,5 +1078,104 @@
   "tags": "综合",
   "fields_json": "{\"category\": \"时政\", \"explain\": \"联播快讯：俄罗斯表示将对日本「再军事化」威胁采取相应措施\\n反映当前东北亚安全形势与俄日关系紧张态势\", \"mnemonic\": \"关键词是「再军事化」，属俄方表态而非联合国决议\", \"importance\": 2, \"time_window\": \"\"}",
   "reverse_hint": "联播快讯：俄罗斯表示将对日本「再军事化」威胁采取相应措施\n反映当前东北亚安全形势与俄日关系紧张态势"
+ },
+ {
+  "front": "中央经济工作会议在北京举行",
+  "back": "中央经济工作会议在北京举行。\n会议报道突出“坚定信心、攻坚克难，推动经济持续向新向优向好发展”。\n人民日报社论提出坚定信心、奋发进取，不断续写“两大奇迹”新篇章。\n\n【挖坑/口诀】中央经济工作会议=定调次年经济政策；“两大奇迹”指经济快速发展、社会长期稳定",
+  "card_type": "common_knowledge",
+  "deck_id": "deck_current_2026-12",
+  "tags": "会议,经济",
+  "fields_json": "{\"category\": \"时政\", \"explain\": \"中央经济工作会议在北京举行。\\n会议报道突出“坚定信心、攻坚克难，推动经济持续向新向优向好发展”。\\n人民日报社论提出坚定信心、奋发进取，不断续写“两大奇迹”新篇章。\", \"mnemonic\": \"中央经济工作会议=定调次年经济政策；“两大奇迹”指经济快速发展、社会长期稳定\", \"importance\": 5, \"time_window\": \"近半年重点关注；每年12月节点\"}",
+  "reverse_hint": "中央经济工作会议在北京举行。\n会议报道突出“坚定信心、攻坚克难，推动经济持续向新向优向好发展”。\n人"
+ },
+ {
+  "front": "学习贯彻习近平在中国文联十二大、中国作协十一大讲话",
+  "back": "人民日报评论员文章：适应新形势，更好担负职责和使命。\n主题为学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话。\n\n【挖坑/口诀】文联十二大、作协十一大，届次不同勿混",
+  "card_type": "common_knowledge",
+  "deck_id": "deck_current_2026-12",
+  "tags": "学习,综合",
+  "fields_json": "{\"category\": \"时政\", \"explain\": \"人民日报评论员文章：适应新形势，更好担负职责和使命。\\n主题为学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话。\", \"mnemonic\": \"文联十二大、作协十一大，届次不同勿混\", \"importance\": 4, \"time_window\": \"近期学习重点\"}",
+  "reverse_hint": "人民日报评论员文章：适应新形势，更好担负职责和使命。\n主题为学习贯彻习近平总书记在中国文联十二大、中"
+ },
+ {
+  "front": "中国“入世”25年经济总量增长超11倍",
+  "back": "中国加入世界贸易组织25年。\n经济总量增长超11倍。\n\n【挖坑/口诀】入世25年（2001年加入WTO），增长超11倍，不是11%",
+  "card_type": "common_knowledge",
+  "deck_id": "deck_current_2026-12",
+  "tags": "经济,外交",
+  "fields_json": "{\"category\": \"时政\", \"explain\": \"中国加入世界贸易组织25年。\\n经济总量增长超11倍。\", \"mnemonic\": \"入世25年（2001年加入WTO），增长超11倍，不是11%\", \"importance\": 4, \"time_window\": \"近半年重点关注\"}",
+  "reverse_hint": "中国加入世界贸易组织25年。\n经济总量增长超11倍。"
+ },
+ {
+  "front": "中国电商物流指数连续四个月环比上升",
+  "back": "中国电商物流指数连续四个月环比上升。\n\n【挖坑/口诀】连续四个月“环比”上升，非同比",
+  "card_type": "common_knowledge",
+  "deck_id": "deck_current_2026-12",
+  "tags": "经济",
+  "fields_json": "{\"category\": \"时政\", \"explain\": \"中国电商物流指数连续四个月环比上升。\", \"mnemonic\": \"连续四个月“环比”上升，非同比\", \"importance\": 3, \"time_window\": \"近半年关注\"}",
+  "reverse_hint": "中国电商物流指数连续四个月环比上升。"
+ },
+ {
+  "front": "我国汽车1—11月出口量首次突破千万辆",
+  "back": "1—11月我国汽车出口量首次突破千万辆。\n\n【挖坑/口诀】1—11月、首次、千万辆三个限定词",
+  "card_type": "common_knowledge",
+  "deck_id": "deck_current_2026-12",
+  "tags": "经济",
+  "fields_json": "{\"category\": \"时政\", \"explain\": \"1—11月我国汽车出口量首次突破千万辆。\", \"mnemonic\": \"1—11月、首次、千万辆三个限定词\", \"importance\": 4, \"time_window\": \"近半年关注\"}",
+  "reverse_hint": "1—11月我国汽车出口量首次突破千万辆。"
+ },
+ {
+  "front": "崇太长江隧道贯通",
+  "back": "崇太长江隧道今日贯通。\n\n【挖坑/口诀】崇太=崇明—太仓，注意隧道名称",
+  "card_type": "common_knowledge",
+  "deck_id": "deck_current_2026-12",
+  "tags": "科技,综合",
+  "fields_json": "{\"category\": \"时政\", \"explain\": \"崇太长江隧道今日贯通。\", \"mnemonic\": \"崇太=崇明—太仓，注意隧道名称\", \"importance\": 3, \"time_window\": \"\"}",
+  "reverse_hint": "崇太长江隧道今日贯通。"
+ },
+ {
+  "front": "打造消费新场景激发冬季消费活力",
+  "back": "各地打造消费新场景，激发冬季消费活力。",
+  "card_type": "common_knowledge",
+  "deck_id": "deck_current_2026-12",
+  "tags": "经济,民生",
+  "fields_json": "{\"category\": \"时政\", \"explain\": \"各地打造消费新场景，激发冬季消费活力。\", \"mnemonic\": \"\", \"importance\": 2, \"time_window\": \"冬季消费节点关注\"}",
+  "reverse_hint": "各地打造消费新场景，激发冬季消费活力。"
+ },
+ {
+  "front": "我国全面规范推进海域分层立体利用",
+  "back": "我国全面规范推进海域分层立体利用。\n\n【挖坑/口诀】关键词：全面规范、分层立体利用",
+  "card_type": "common_knowledge",
+  "deck_id": "deck_current_2026-12",
+  "tags": "生态,经济,法治",
+  "fields_json": "{\"category\": \"时政\", \"explain\": \"我国全面规范推进海域分层立体利用。\", \"mnemonic\": \"关键词：全面规范、分层立体利用\", \"importance\": 4, \"time_window\": \"近半年重点关注\"}",
+  "reverse_hint": "我国全面规范推进海域分层立体利用。"
+ },
+ {
+  "front": "中央财政安排5.23亿元助力畜牧业生产平稳越冬",
+  "back": "中央财政安排5.23亿元。\n用于助力畜牧业生产平稳越冬。\n\n【挖坑/口诀】5.23亿元、畜牧业越冬，注意金额",
+  "card_type": "common_knowledge",
+  "deck_id": "deck_current_2026-12",
+  "tags": "经济,民生",
+  "fields_json": "{\"category\": \"时政\", \"explain\": \"中央财政安排5.23亿元。\\n用于助力畜牧业生产平稳越冬。\", \"mnemonic\": \"5.23亿元、畜牧业越冬，注意金额\", \"importance\": 4, \"time_window\": \"近半年关注\"}",
+  "reverse_hint": "中央财政安排5.23亿元。\n用于助力畜牧业生产平稳越冬。"
+ },
+ {
+  "front": "我国将建立全国统一的数字人身份标识体系",
+  "back": "我国将建立全国统一的数字人身份标识体系。\n\n【挖坑/口诀】“数字人身份标识体系”强调全国统一",
+  "card_type": "common_knowledge",
+  "deck_id": "deck_current_2026-12",
+  "tags": "科技,法治",
+  "fields_json": "{\"category\": \"时政\", \"explain\": \"我国将建立全国统一的数字人身份标识体系。\", \"mnemonic\": \"“数字人身份标识体系”强调全国统一\", \"importance\": 3, \"time_window\": \"近半年关注\"}",
+  "reverse_hint": "我国将建立全国统一的数字人身份标识体系。"
+ },
+ {
+  "front": "强流重离子加速器大科学装置投入正式运行",
+  "back": "强流重离子加速器大科学装置投入正式运行。\n\n【挖坑/口诀】强流重离子加速器，不是强流质子加速器",
+  "card_type": "common_knowledge",
+  "deck_id": "deck_current_2026-12",
+  "tags": "科技",
+  "fields_json": "{\"category\": \"时政\", \"explain\": \"强流重离子加速器大科学装置投入正式运行。\", \"mnemonic\": \"强流重离子加速器，不是强流质子加速器\", \"importance\": 4, \"time_window\": \"近半年关注\"}",
+  "reverse_hint": "强流重离子加速器大科学装置投入正式运行。"
  }
 ]
